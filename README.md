@@ -18,9 +18,16 @@ Unsupported at-rules/selectors fail explicitly.
 
 `raiseComponentValues(source)` or `raise(source, {context: 'componentValues'})`
 captures component tokens with separate raw/decoded values, numeric spellings
-and flags. `emitComponentValuesInk(unit)` emits ordinary balanced-component
+and flags. Capture runs a generic JavaScript lowering of the ordinary Ink CSS
+libraries through `@ink/web-runtime/css`. The default character profile is
+`current`; `profile: 'legacy-characters'` selects the earlier non-ASCII name set.
+The profile and exact compiler/core/artifact identities remain in capture
+provenance. This is separate from custom-property argument/substitution profiles.
+`emitComponentValuesInk(unit)` emits ordinary balanced-component
 indexing. The CSS source output library returns this immutable capture's exact
-original text; serialization of newly computed tokens remains unfinished.
+original text. Its separate `lowerComponentValues` operation emits computed
+semantic token streams using the same ordinary kernel; canonical property-specific
+CSSOM formatting and comment preservation remain unfinished.
 
 `emitCustomPropertiesInk(stylesheet, {inline, namespaces, matchingBudget})`
 emits ordinary unregistered custom-property matching, eligibility, substitution,

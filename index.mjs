@@ -5,9 +5,10 @@ export {emitSelectorInk,emitSelectorBatchInk} from './selectors.mjs';
 export {emitStylesheetCandidatesInk} from './stylesheet.mjs';
 export {raiseComponentValues,emitComponentValuesInk} from './components.mjs';
 export {emitCustomPropertiesInk} from './custom-properties.mjs';
-export function raise(source, {filename = '<source>', context = 'stylesheet'} = {}) {
+export function raise(source, {filename = '<source>', context = 'stylesheet', profile, maxTokens} = {}) {
   if (typeof source !== 'string') throw new WebDiagnostic('css-input', 'CSS source must be a string');
-  if(context==='componentValues')return raiseComponentValues(source,{filename});
+  if(context==='componentValues')return raiseComponentValues(source,{filename,profile,maxTokens});
+  if(profile!==undefined||maxTokens!==undefined)throw new WebDiagnostic('css-configuration','CSS token profiles and budgets require componentValues context');
   const diagnostics = [];
   let tree;
   try {
