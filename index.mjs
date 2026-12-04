@@ -1,12 +1,16 @@
 import * as css from 'css-tree';
 import {createUnit, WebDiagnostic} from '@ink/web-ir';
 import {raiseComponentValues} from './components.mjs';
+import {raiseUnicodeRanges} from './unicode-range.mjs';
+export {raiseUnicodeRanges,emitUnicodeRangesInk} from './unicode-range.mjs';
 export {emitSelectorInk,emitSelectorBatchInk} from './selectors.mjs';
 export {emitStylesheetCandidatesInk} from './stylesheet.mjs';
 export {raiseComponentValues,emitComponentValuesInk} from './components.mjs';
 export {emitCustomPropertiesInk} from './custom-properties.mjs';
-export function raise(source, {filename = '<source>', context = 'stylesheet', profile, maxTokens} = {}) {
+export function raise(source, {filename = '<source>', context = 'stylesheet', profile, maxTokens, maxRanges} = {}) {
   if (typeof source !== 'string') throw new WebDiagnostic('css-input', 'CSS source must be a string');
+  if(context==='unicodeRange'){if(profile!==undefined||maxTokens!==undefined)throw new WebDiagnostic('css-configuration','Unicode descriptor context uses maxRanges');return raiseUnicodeRanges(source,{filename,maxRanges});}
+  if(maxRanges!==undefined)throw new WebDiagnostic('css-configuration','CSS range budgets require unicodeRange context');
   if(context==='componentValues')return raiseComponentValues(source,{filename,profile,maxTokens});
   if(profile!==undefined||maxTokens!==undefined)throw new WebDiagnostic('css-configuration','CSS token profiles and budgets require componentValues context');
   const diagnostics = [];

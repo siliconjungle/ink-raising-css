@@ -49,4 +49,10 @@ layout/paint, native hosts, source correspondence and arbitrary web application
 acceptance remain unfinished. Selected finite cross-target checks do not close
 those requirements.
 
+`raiseUnicodeRanges(source)` or `raise(source, {context: "unicodeRange"})`
+validates a Unicode font descriptor with the ordinary Ink kernel.
+`emitUnicodeRangesInk(unit)` emits range and membership definitions; the compiler
+API/CLI accepts `unicode-range` mode. This standalone descriptor entry does not
+complete automatic stylesheet/font-face/host integration or font loading/layout.
+
 Install this development library from `git+https://github.com/siliconjungle/ink-raising-css.git`. Internal dependencies use full Git commit pins. An npm registry release and complete web-platform support are not implied.
