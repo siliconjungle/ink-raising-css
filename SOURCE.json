@@ -1,13 +1,16 @@
 {
-  "format": "ink-web-public-source-export-v1",
-  "source_revision": "3ed6ddaa4ac1399c19fecc17b06f679b8a5d60ff",
+  "format": "ink-web-public-source-export-v2",
+  "source_revision": "7dbd02f85c335058687808c7ceca6fbb5925e12e",
   "source_package": "@ink/raising-css",
   "source_files": {
-    "packages/raising-css/index.mjs": "285eb119680a56a9c0c40b4eb7ab7f843a3694e59d1016ecad6519ad8e2d3ee4",
-    "packages/raising-css/storage-retention.json": "1ba5daab8b7777662f5c3abb9249976d1b823c68dbe4c3266ad614ad844d6e9e"
+    "packages/raising-css/index.mjs": "f6d8f72135afd4befd688fd26d5831ea8d09b08cecad328aa2c98ad9ff28aa23",
+    "packages/raising-css/selectors.mjs": "6656da1f7618e8d9ecad41240f615508dd6a80a205d1c72cc7f180587f520c51",
+    "packages/raising-css/stylesheet.mjs": "3b036f51861dcc47d8d96d1c492795fd9487bbfb3b5f220268d59d0c0cf46b3e"
   },
   "internal_dependencies": {
-    "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d"
+    "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d",
+    "@ink/web-runtime": "103a00c3f7dbf53480b15d3f12c4c6d49f1c2917"
   },
-  "scope": "Declared authored package/runtime source export. Repository packaging and dependency pins are derived metadata; no frontend/source/target equivalence proof is inferred."
+  "previous_public_commit": "85a0607803a95c769b53072eb679b08d4b847a6f",
+  "scope": "Exact authored implementation/runtime source with derived repository/dependency/documentation metadata. Preserves public Git ancestry. Publication is not a source-equivalence or full language/browser/target/performance claim."
 }

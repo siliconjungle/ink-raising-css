@@ -1,15 +1,29 @@
-# @ink/raising-css
+# Ink CSS raising
 
-Source capture and partial raising into the Ink web-language representation.
+`raise(source)` captures a stylesheet with css-tree3.2.1 and exact source identity.
+`raise(source, {context: 'selectorList'})` captures a selector list.
 
-This is a development implementation. Full ECMAScript/TypeScript semantics, HTML/CSS browser execution, arbitrary React/Three.js projects, source correspondence, complete target/standards conformance and performance remain unfinished. Publication is not a completion claim.
+`emitSelectorInk(unit, {namespaces, budget})` emits ordinary Ink matching and
+selection functions over owned DOM trees. `emitSelectorBatchInk(units, options)`
+shares data modules across a selector cohort. Matching/specificity live in the
+ordinary runtime library; language lowerers do not implement CSS behavior.
 
-Install from this public Git repository:
+`emitStylesheetCandidatesInk(unit, options)` emits static rule matching and raw
+declaration candidates with namespace and cascade-layer metadata. Named, nested,
+reopened and anonymous layers retain their order. Its candidate type differs
+from the validated, expanded declarations accepted by `css-cascade.ink`.
+Property grammar, aliases, shorthand expansion, CSS-wide rollback and computed
+values still need implementation. Parser acceptance alone does not validate a
+property value. Unsupported at-rules/selectors fail explicitly.
 
-```sh
-npm install git+https://github.com/siliconjungle/ink-raising-css.git
-```
+Each emitter returns `source`, declared sibling `files`, `exports`, `frontend`
+provenance and its precise scope. Keep the generated files together. The
+`@ink/web-compiler` API admits selector or stylesheet-candidates output through a
+caller-supplied Ink compiler; source-format output uses `@ink/lowering-css`.
 
-Internal Ink dependencies use exact 40-character public Git commit pins. An npm registry release is not implied. The package includes its own source and license; no private workspace runtime directory is required.
+This is a development library. Full CSS, DOM/browser behavior, style resolution,
+layout/paint, native hosts, source correspondence and arbitrary web application
+acceptance remain unfinished. Selected finite cross-target checks do not close
+those requirements.
 
-Run the package boundary check with `npm test`. Use an independently installed Ink compiler executable when calling admission/lowering APIs.
+Install this development library from `git+https://github.com/siliconjungle/ink-raising-css.git`. Internal dependencies use full Git commit pins. An npm registry release and complete web-platform support are not implied.

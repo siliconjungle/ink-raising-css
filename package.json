@@ -6,7 +6,8 @@
   "exports": "./index.mjs",
   "dependencies": {
     "css-tree": "3.2.1",
-    "@ink/web-ir": "git+https://github.com/siliconjungle/ink-web-ir.git#2e58c36d0a9b7577856936a314f567d83c502b8d"
+    "@ink/web-ir": "git+https://github.com/siliconjungle/ink-web-ir.git#2e58c36d0a9b7577856936a314f567d83c502b8d",
+    "@ink/web-runtime": "git+https://github.com/siliconjungle/ink-web-runtime.git#103a00c3f7dbf53480b15d3f12c4c6d49f1c2917"
   },
   "repository": {
     "type": "git",

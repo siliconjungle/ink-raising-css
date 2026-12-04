@@ -1,5 +1,7 @@
 import * as css from 'css-tree';
 import {createUnit, WebDiagnostic} from '@ink/web-ir';
+export {emitSelectorInk,emitSelectorBatchInk} from './selectors.mjs';
+export {emitStylesheetCandidatesInk} from './stylesheet.mjs';
 export function raise(source, {filename = '<source>', context = 'stylesheet'} = {}) {
   if (typeof source !== 'string') throw new WebDiagnostic('css-input', 'CSS source must be a string');
   const diagnostics = [];
