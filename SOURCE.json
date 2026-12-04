@@ -1,20 +1,22 @@
 {
   "format": "ink-web-public-source-export-v2",
-  "source_revision": "d19cf71be6a48b3e094fbb53441fc091972820e4",
+  "source_revision": "02f4b0cf2a106635f76594742a3583925b61d249",
   "source_package": "@ink/raising-css",
   "source_files": {
     "packages/raising-css/components.mjs": "dd09b155cb07b4f450dca772ad453c6911280ede0e787bd304a44b8082fae6a2",
     "packages/raising-css/custom-properties.mjs": "b23ed6ee21a2b759fd75237b15f3606872e1775f7dca6d2ba0b7c88240a01230",
-    "packages/raising-css/index.mjs": "2b3593bd283c8b7c90ecdff6c17bf825d4349f3cc688614130d4817dcb694990",
+    "packages/raising-css/index.mjs": "20f9d88a0fd5679c04bc0c24926a4cf7742695a629cdfb47fe7654d78987cd29",
+    "packages/raising-css/property-constraints.json": "cce02f0aea926ab2bf354568d991b5a63e64654085246a77c3324d8b7e7da82f",
+    "packages/raising-css/property-grammars.mjs": "bf17596b14e2afa8c954105b314ada430476bae5b31545d8e763a78268d09bf4",
     "packages/raising-css/selectors.mjs": "6656da1f7618e8d9ecad41240f615508dd6a80a205d1c72cc7f180587f520c51",
     "packages/raising-css/stylesheet.mjs": "3b036f51861dcc47d8d96d1c492795fd9487bbfb3b5f220268d59d0c0cf46b3e",
     "packages/raising-css/unicode-range.mjs": "30bc15e9e3986802500b94ffa478f9522d8edbb71e50f498898b920351d36db5",
-    "packages/raising-css/value-grammar.mjs": "38871ec9156e7512078863e826f70992c0fb7a148d79d1d3d3a3c72320c63e31"
+    "packages/raising-css/value-grammar.mjs": "a29f18ad760784547a016830df26a08d12b156ff7bafcd6dc234c11c3da6ccfc"
   },
   "internal_dependencies": {
     "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d",
-    "@ink/web-runtime": "a24772b1a1f1ca5b2e45cc0e6adea30b94b6ea20"
+    "@ink/web-runtime": "8926664b38b576862b995a5f28ebc590949b704d"
   },
-  "previous_public_commit": "bf61ed337037b6c8f7b1ee6be0c4962fdb6f6747",
+  "previous_public_commit": "eee1403b3d5c69d1d757ad43271e32ee17957665",
   "scope": "Exact authored implementation/runtime source with derived repository/dependency/documentation metadata. Preserves public Git ancestry. Publication is not a source-equivalence or full language/browser/target/performance claim."
 }

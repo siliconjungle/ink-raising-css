@@ -26,6 +26,21 @@ multiplier. The emitter recaptures all declared source inputs before emission.
 This API does not complete property grammar/typed math, shorthand expansion,
 CSSOM formatting or automatic stylesheet/CLI execution. Complete platform support and a new stylesheet compiler mode are not implied.
 
+`cssValueDefinitions()` supplies the pinned grammar catalog with an explicit
+authored numeric-constraint layer. `raisePropertyValueGrammar(name, {definitions})`
+looks up a known property and emits the same ordinary grammar data; property
+names use ASCII case folding. Unknown properties reject explicitly. The layer
+covers selected nonnegative/minimum restrictions, not all property prose rules.
+
+Range captures preserve decimal/exponent/unit spellings without first rounding
+them through JavaScript Number. Exact-zero repetitions stay distinct from
+unbounded repetitions; counts outside u32 reject before Ink emission. Ordinary
+numeric runtime libraries check literal ranges with exact decimal/rational
+comparisons and explicitly finite binary64 cross-radian comparisons. Four
+captured browser precision differences remain documented. Typed calculations,
+context-dependent conversions, deferred clamping/rounding and complete numeric
+property semantics remain unfinished.
+
 `raiseComponentValues(source)` or `raise(source, {context: 'componentValues'})`
 captures component tokens with separate raw/decoded values, numeric spellings
 and flags. Capture runs a generic JavaScript lowering of the ordinary Ink CSS

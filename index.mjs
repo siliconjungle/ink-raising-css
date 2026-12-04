@@ -4,6 +4,7 @@ import {raiseComponentValues} from './components.mjs';
 import {raiseUnicodeRanges} from './unicode-range.mjs';
 import {raiseValueGrammar} from './value-grammar.mjs';
 export {raiseValueGrammar,emitValueGrammarInk} from './value-grammar.mjs';
+export {withNumericPropertyConstraints,cssValueDefinitions,raisePropertyValueGrammar} from './property-grammars.mjs';
 export {raiseUnicodeRanges,emitUnicodeRangesInk} from './unicode-range.mjs';
 export {emitSelectorInk,emitSelectorBatchInk} from './selectors.mjs';
 export {emitStylesheetCandidatesInk} from './stylesheet.mjs';

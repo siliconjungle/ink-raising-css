@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "scope": "Authored numeric constraints missing from the pinned css-tree3.2.1 syntax data. These entries do not complete all prose constraints or property semantics.",
+  "types": {
+    "line-width": "<length [0,∞]> | thin | medium | thick",
+    "single-animation-iteration-count": "infinite | <number [0,∞]>"
+  },
+  "properties": {
+    "column-count": "auto | <integer [1,∞]>",
+    "flex-grow": "<number [0,∞]>",
+    "flex-shrink": "<number [0,∞]>",
+    "line-height": "normal | <number [0,∞]> | <length-percentage [0,∞]>",
+    "stroke-width": "<number [0,∞]> | <length-percentage [0,∞]>"
+  },
+  "sources": {
+    "line-width": "https://drafts.csswg.org/css-backgrounds-3/#the-border-width",
+    "single-animation-iteration-count": "https://drafts.csswg.org/css-animations-1/#animation-iteration-count",
+    "column-count": "https://drafts.csswg.org/css-multicol-1/#cc",
+    "flex-grow": "https://drafts.csswg.org/css-flexbox-1/#flex-grow-property",
+    "flex-shrink": "https://drafts.csswg.org/css-flexbox-1/#flex-shrink-property",
+    "line-height": "https://drafts.csswg.org/css-inline-3/#line-height-property",
+    "stroke-width": "https://svgwg.org/svg2-draft/painting.html#StrokeWidth"
+  }
+}
