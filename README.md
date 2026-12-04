@@ -37,9 +37,20 @@ them through JavaScript Number. Exact-zero repetitions stay distinct from
 unbounded repetitions; counts outside u32 reject before Ink emission. Ordinary
 numeric runtime libraries check literal ranges with exact decimal/rational
 comparisons and explicitly finite binary64 cross-radian comparisons. Four
-captured browser precision differences remain documented. Typed calculations,
-context-dependent conversions, deferred clamping/rounding and complete numeric
+captured browser precision differences remain documented. Calculation evaluation,
+context-dependent conversions, applying deferred clamping/rounding and complete numeric
 property semantics remain unfinished.
+
+`raiseMath(source, {percentageBasis})`, also available through
+`raise(source, {context: 'math', percentageBasis})`, captures an ordinary typed
+calculation tree. The basis is null or `length`, `angle`, `time`, `frequency`,
+`resolution`, `flex` or `percent`; it is part of the capture identity.
+`emitMathInk(unit)` recaptures the original source/context before emitting
+bounded ordinary Ink calculation-tree modules. `lower(unit)` preserves the
+original CSS source. The compiler API/CLI accepts `math` mode and the CLI
+`--percentage-basis` option. Parsing/type eligibility is implemented; numeric
+evaluation, canonical calculation serialization and production declaration/
+computed-value integration remain open.
 
 `raiseComponentValues(source)` or `raise(source, {context: 'componentValues'})`
 captures component tokens with separate raw/decoded values, numeric spellings

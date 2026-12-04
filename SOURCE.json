@@ -1,11 +1,12 @@
 {
   "format": "ink-web-public-source-export-v2",
-  "source_revision": "02f4b0cf2a106635f76594742a3583925b61d249",
+  "source_revision": "efa6a6747178581fe294e00ddc828a9983b60c93",
   "source_package": "@ink/raising-css",
   "source_files": {
     "packages/raising-css/components.mjs": "dd09b155cb07b4f450dca772ad453c6911280ede0e787bd304a44b8082fae6a2",
     "packages/raising-css/custom-properties.mjs": "b23ed6ee21a2b759fd75237b15f3606872e1775f7dca6d2ba0b7c88240a01230",
-    "packages/raising-css/index.mjs": "20f9d88a0fd5679c04bc0c24926a4cf7742695a629cdfb47fe7654d78987cd29",
+    "packages/raising-css/index.mjs": "ef79cdb525d1ab10e4909f95f3b04f98dd5de1444e35b01ca4345b2f9465207c",
+    "packages/raising-css/math.mjs": "ab9e67621016d3995a3e90fa1919d0bc6484b27aa8bd969847e3067ad6079118",
     "packages/raising-css/property-constraints.json": "cce02f0aea926ab2bf354568d991b5a63e64654085246a77c3324d8b7e7da82f",
     "packages/raising-css/property-grammars.mjs": "bf17596b14e2afa8c954105b314ada430476bae5b31545d8e763a78268d09bf4",
     "packages/raising-css/selectors.mjs": "6656da1f7618e8d9ecad41240f615508dd6a80a205d1c72cc7f180587f520c51",
@@ -15,8 +16,8 @@
   },
   "internal_dependencies": {
     "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d",
-    "@ink/web-runtime": "8926664b38b576862b995a5f28ebc590949b704d"
+    "@ink/web-runtime": "420c7032bbe99104678fcee5b6118664cc39b3b6"
   },
-  "previous_public_commit": "eee1403b3d5c69d1d757ad43271e32ee17957665",
+  "previous_public_commit": "a81a97f3fb07dcbe4158a8d18fe29d6e2b4e77fe",
   "scope": "Exact authored implementation/runtime source with derived repository/dependency/documentation metadata. Preserves public Git ancestry. Publication is not a source-equivalence or full language/browser/target/performance claim."
 }
