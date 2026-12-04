@@ -7,7 +7,7 @@
   "dependencies": {
     "css-tree": "3.2.1",
     "@ink/web-ir": "git+https://github.com/siliconjungle/ink-web-ir.git#2e58c36d0a9b7577856936a314f567d83c502b8d",
-    "@ink/web-runtime": "git+https://github.com/siliconjungle/ink-web-runtime.git#75f457db90cc09761df5c5d20030e75cbaaddc6c"
+    "@ink/web-runtime": "git+https://github.com/siliconjungle/ink-web-runtime.git#a24772b1a1f1ca5b2e45cc0e6adea30b94b6ea20"
   },
   "repository": {
     "type": "git",

@@ -16,6 +16,16 @@ General property grammar, aliases, shorthand expansion and computed values still
 need implementation. Parser acceptance alone does not validate a property value.
 Unsupported at-rules/selectors fail explicitly.
 
+`raiseValueGrammar(source, {types, properties})`, also available through
+`raise(source, {context: 'valueDefinition', types, properties})`, captures CSS
+value-definition syntax as ordinary grammar data. `emitValueGrammarInk(unit)`
+emits its graph in bounded source modules for `css-value-grammar.ink`. Declared
+definitions are source strings; primitive/ranged types remain explicit requests
+to ordinary libraries. Property references omit their top-level comma-list
+multiplier. The emitter recaptures all declared source inputs before emission.
+This API does not complete property grammar/typed math, shorthand expansion,
+CSSOM formatting or automatic stylesheet/CLI execution. Complete platform support and a new stylesheet compiler mode are not implied.
+
 `raiseComponentValues(source)` or `raise(source, {context: 'componentValues'})`
 captures component tokens with separate raw/decoded values, numeric spellings
 and flags. Capture runs a generic JavaScript lowering of the ordinary Ink CSS

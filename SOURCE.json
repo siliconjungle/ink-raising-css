@@ -1,19 +1,20 @@
 {
   "format": "ink-web-public-source-export-v2",
-  "source_revision": "1e3306d948a200dcae27b6ed1a66fdc6785e3fe6",
+  "source_revision": "d19cf71be6a48b3e094fbb53441fc091972820e4",
   "source_package": "@ink/raising-css",
   "source_files": {
     "packages/raising-css/components.mjs": "dd09b155cb07b4f450dca772ad453c6911280ede0e787bd304a44b8082fae6a2",
     "packages/raising-css/custom-properties.mjs": "b23ed6ee21a2b759fd75237b15f3606872e1775f7dca6d2ba0b7c88240a01230",
-    "packages/raising-css/index.mjs": "f8345abc2e1dd1c1bdcc977625abe6be4d81ff5175bbc183c65e937f5e389df3",
+    "packages/raising-css/index.mjs": "2b3593bd283c8b7c90ecdff6c17bf825d4349f3cc688614130d4817dcb694990",
     "packages/raising-css/selectors.mjs": "6656da1f7618e8d9ecad41240f615508dd6a80a205d1c72cc7f180587f520c51",
     "packages/raising-css/stylesheet.mjs": "3b036f51861dcc47d8d96d1c492795fd9487bbfb3b5f220268d59d0c0cf46b3e",
-    "packages/raising-css/unicode-range.mjs": "30bc15e9e3986802500b94ffa478f9522d8edbb71e50f498898b920351d36db5"
+    "packages/raising-css/unicode-range.mjs": "30bc15e9e3986802500b94ffa478f9522d8edbb71e50f498898b920351d36db5",
+    "packages/raising-css/value-grammar.mjs": "38871ec9156e7512078863e826f70992c0fb7a148d79d1d3d3a3c72320c63e31"
   },
   "internal_dependencies": {
     "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d",
-    "@ink/web-runtime": "75f457db90cc09761df5c5d20030e75cbaaddc6c"
+    "@ink/web-runtime": "a24772b1a1f1ca5b2e45cc0e6adea30b94b6ea20"
   },
-  "previous_public_commit": "ec09a8c789ef0876b49acf87c4c65da5d1d5ba4c",
+  "previous_public_commit": "bf61ed337037b6c8f7b1ee6be0c4962fdb6f6747",
   "scope": "Exact authored implementation/runtime source with derived repository/dependency/documentation metadata. Preserves public Git ancestry. Publication is not a source-equivalence or full language/browser/target/performance claim."
 }
