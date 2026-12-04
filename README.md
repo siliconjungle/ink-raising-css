@@ -12,14 +12,30 @@ ordinary runtime library; language lowerers do not implement CSS behavior.
 declaration candidates with namespace and cascade-layer metadata. Named, nested,
 reopened and anonymous layers retain their order. Its candidate type differs
 from the validated, expanded declarations accepted by `css-cascade.ink`.
-Property grammar, aliases, shorthand expansion, CSS-wide rollback and computed
-values still need implementation. Parser acceptance alone does not validate a
-property value. Unsupported at-rules/selectors fail explicitly.
+General property grammar, aliases, shorthand expansion and computed values still
+need implementation. Parser acceptance alone does not validate a property value.
+Unsupported at-rules/selectors fail explicitly.
+
+`raiseComponentValues(source)` or `raise(source, {context: 'componentValues'})`
+captures component tokens with separate raw/decoded values, numeric spellings
+and flags. `emitComponentValuesInk(unit)` emits ordinary balanced-component
+indexing. The CSS source output library returns this immutable capture's exact
+original text; serialization of newly computed tokens remains unfinished.
+
+`emitCustomPropertiesInk(stylesheet, {inline, namespaces, matchingBudget})`
+emits ordinary unregistered custom-property matching, eligibility, substitution,
+inheritance and CSS-wide defaulting/rollback. Optional `inline` is a separate
+`declarationList` capture. Its generated `css_custom_properties` function takes
+an owned DOM store, scope/node IDs, already computed parent environment, inline
+selection, explicit current/legacy profile and resource limits. Combine matched
+declarations from multiple sheets before computing them; separate per-sheet
+environments cannot be merged to implement a stylesheet cascade.
 
 Each emitter returns `source`, declared sibling `files`, `exports`, `frontend`
 provenance and its precise scope. Keep the generated files together. The
-`@ink/web-compiler` API admits selector or stylesheet-candidates output through a
-caller-supplied Ink compiler; source-format output uses `@ink/lowering-css`.
+`@ink/web-compiler` API admits selector, stylesheet-candidates, component-values
+or custom-properties output through a caller-supplied Ink compiler; source-format
+output uses `@ink/lowering-css`.
 
 This is a development library. Full CSS, DOM/browser behavior, style resolution,
 layout/paint, native hosts, source correspondence and arbitrary web application

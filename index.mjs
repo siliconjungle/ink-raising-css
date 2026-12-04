@@ -1,9 +1,13 @@
 import * as css from 'css-tree';
 import {createUnit, WebDiagnostic} from '@ink/web-ir';
+import {raiseComponentValues} from './components.mjs';
 export {emitSelectorInk,emitSelectorBatchInk} from './selectors.mjs';
 export {emitStylesheetCandidatesInk} from './stylesheet.mjs';
+export {raiseComponentValues,emitComponentValuesInk} from './components.mjs';
+export {emitCustomPropertiesInk} from './custom-properties.mjs';
 export function raise(source, {filename = '<source>', context = 'stylesheet'} = {}) {
   if (typeof source !== 'string') throw new WebDiagnostic('css-input', 'CSS source must be a string');
+  if(context==='componentValues')return raiseComponentValues(source,{filename});
   const diagnostics = [];
   let tree;
   try {
