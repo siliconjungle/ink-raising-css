@@ -1,0 +1,13 @@
+{
+  "format": "ink-web-public-source-export-v1",
+  "source_revision": "3ed6ddaa4ac1399c19fecc17b06f679b8a5d60ff",
+  "source_package": "@ink/raising-css",
+  "source_files": {
+    "packages/raising-css/index.mjs": "285eb119680a56a9c0c40b4eb7ab7f843a3694e59d1016ecad6519ad8e2d3ee4",
+    "packages/raising-css/storage-retention.json": "1ba5daab8b7777662f5c3abb9249976d1b823c68dbe4c3266ad614ad844d6e9e"
+  },
+  "internal_dependencies": {
+    "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d"
+  },
+  "scope": "Declared authored package/runtime source export. Repository packaging and dependency pins are derived metadata; no frontend/source/target equivalence proof is inferred."
+}

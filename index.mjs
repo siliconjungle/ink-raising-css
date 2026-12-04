@@ -1,0 +1,11 @@
+import * as css from 'css-tree';
+import {createUnit, WebDiagnostic} from '@ink/web-ir';
+export function raise(source, {filename = '<source>', context = 'stylesheet'} = {}) {
+  if (typeof source !== 'string') throw new WebDiagnostic('css-input', 'CSS source must be a string');
+  const diagnostics = [];
+  let tree;
+  try {
+    tree = css.toPlainObject(css.parse(source, {context, filename, positions: true, parseCustomProperty: false, onParseError: d => diagnostics.push({message: d.message, offset: d.offset, line: d.line, column: d.column})}));
+  } catch (error) { throw new WebDiagnostic('css-syntax', error.message, {filename, start: error.offset ?? 0}); }
+  return createUnit({dialect: 'css', source, filename, tree, parser: {name: 'css-tree', version: '3.2.1', context}, diagnostics});
+}

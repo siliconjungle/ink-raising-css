@@ -1,0 +1,25 @@
+{
+  "name": "@ink/raising-css",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "dependencies": {
+    "css-tree": "3.2.1",
+    "@ink/web-ir": "git+https://github.com/siliconjungle/ink-web-ir.git#2e58c36d0a9b7577856936a314f567d83c502b8d"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siliconjungle/ink-raising-css.git"
+  },
+  "homepage": "https://github.com/siliconjungle/ink-raising-css#readme",
+  "bugs": {
+    "url": "https://github.com/siliconjungle/ink-raising-css/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
